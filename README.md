@@ -1,7 +1,7 @@
-**Advanced Dialogflow Chatbot: Loan + Investment Assistant
+Advanced Dialogflow Chatbot: Loan + Investment Assistant
 
 
-Project Overview**
+Project Overview
 
 
 This project demonstrates an advanced finance chatbot built on Dialogflow ES to assist users with three common personal finance needs: loan eligibility guidance, EMI estimation, and investment suggestions based on risk level.
