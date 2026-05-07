@@ -28,30 +28,6 @@ This project solves the problem by creating a chatbot that can respond instantly
 
 
 
-*Project Structure*
-
-
-text
-Advanced-Dialogflow-Chatbot/
-│
-├── intents/
-│   ├── Loan_Eligibility_Advanced
-│   ├── EMI_Calculation
-│   └── Investment_Advice_Advanced
-│
-├── entities/
-│   └── risk_level
-│
-├── screenshots/
-│   ├── agent_name.png
-│   ├── intent_list.png
-│   ├── training_phrases.png
-│   ├── parameters_section.png
-│   └── chatbot_test_conversation.png
-│
-└── README.md
-
-
 Key Features
 
 
@@ -77,13 +53,13 @@ No-code implementation suitable for student learning and demo projects
 
 ### 1. Dialogflow
 
-![Google Form](dialog_flow.png)
+![Finance assistant](df.jpeg)
 
 ---
 
 ### 2. Dialog flow
 
-![Google Sheet](dialogflow_screenshot.png)
+![Finance assistant](df2.jpeg)
 
 
 *How to Run*
